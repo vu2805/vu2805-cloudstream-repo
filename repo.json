@@ -1,0 +1,8 @@
+{
+  "name": "Vu2805 CloudStream Repository",
+  "description": "Personal CloudStream repository for publicly available and legally accessible media providers.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/recloudstream/extensions/builds/plugins.json"
+  ]
+}
